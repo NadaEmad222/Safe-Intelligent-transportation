@@ -1,4 +1,4 @@
-# Safe Intelligent Transportation in Smart Cities Using AI🚗
+# Safe Intelligent Transportation 🚗
 
 The concept of Safe Intelligent transportation leverages technology advancements and AI to enhance the sustainability, efficacy, and security of urban transportation networks in Digital Cities. It involves integrating cutting-edge technologies with transportation infrastructure and vehicles to facilitate statistical analysis, real-time detections, and automated decision-making.
 
